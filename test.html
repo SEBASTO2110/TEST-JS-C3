@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrendStore · Reporte Top 10 Clientes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="test.css">
+    <script src="test.js"></script>
+    
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="navbar-inner contenedor-principal">
+            <a href="#" class="brand">
+                <span class="brand-mark">T</span>
+                <div class="brand-copy">
+                    <h1>TrendStore</h1>
+                    <p>Reporte mensual</p>
+                </div>
+            </a>
+            <div class="nav-actions">
+                <span class="nav-badge">Mes anterior</span>
+            </div>
+        </div>
+    </nav>
+    <main class="main-reporte">
+        <section class="hero-reporte">
+            <div class="contenedor-principal hero-grid">
+                <div class="hero-text">
+                    <span class="section-label">Reporte de clientes</span>
+                    <h2>Top 10 clientes por valor de compras</h2>
+                    <p>Este reporte muestra los clientes con mayor gasto en el mes inmediatamente
+                        anterior, con conteo de pedidos y fecha de última compra.</p>
+                </div>
+                <div class="hero-summary-card">
+                    <div class="summary-card-top">
+                        <span class="summary-label">Periodo analizado</span>
+                        <strong id="periodoAnterior">—</strong>
+                    </div>
+                    <p class="summary-description">Actualiza la página después de generar pedidos en el
+                        sistema para ver los datos recientes en el mismo navegador.</p>
+                </div>
+            </div>
+        </section>
+        <section class="section-cards contenedor-principal" aria-label="Resumen del
+reporte">
+            <div id="resumenCards" class="grid-cards"></div>
+        </section>
+        <section class="section-table contenedor-principal" aria-label="Tabla de los 10
+clientes con mayor valor">
+            <div class="section-head">
+                <span class="section-label">Resultados</span>
+                <h3>Los 10 clientes con mayor valor total comprado</h3>
+            </div>
+            <div id="mensajeEstado" class="mensaje-estado"></div>
+            <div id="loader" class="loader-card" role="status" aria-live="polite">
+                <div class="loader-ring"></div>
+                <p>Cargando datos del reporte...</p>
+            </div>
+            <div id="tablaWrapper" class="tabla-wrapper oculto">
+                <table class="tabla-reporte">
+                    <thead>
+                        <tr>
+                            <th>Posición</th>
+                            <th>Cliente</th>
+                            <th>Correo</th>
+                            <th>Pedidos</th>
+                            <th>Total Comprado</th>
+                            <th>Última Compra</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaBody"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
